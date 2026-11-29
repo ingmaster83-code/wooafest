@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T22:43:11.943980",
-  "total": 92,
+  "updated": "2026-11-29T23:02:11.962290",
+  "total": 122,
   "items": [
     {
       "title": "[ISSF] 세계사격선수권대회",
@@ -693,8 +693,18 @@
       "area": ""
     },
     {
-      "title": "2026 KSIA President&#039;s Cup FIS Alpine Ski Championship",
-      "place": "Alpensia resort",
+      "title": "2026 KSIA PRESIDENT&#039;S CUP FIS ALPINE SKI RACE(W)",
+      "place": "Alpensia Resort",
+      "startDate": "20261228",
+      "endDate": "20261229",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2026 KSIA PRESIDENT&#039;S CUP FIS ALPINE SKI RACE(M)",
+      "place": "Alpensia Resort",
       "startDate": "20261228",
       "endDate": "20261229",
       "realm": "체육",
@@ -753,16 +763,6 @@
       "area": ""
     },
     {
-      "title": "2026 MBC배 전국수영대회(다이빙)",
-      "place": "김천실내수영장",
-      "startDate": "20261210",
-      "endDate": "20261214",
-      "realm": "체육",
-      "fee": "",
-      "seq": "",
-      "area": ""
-    },
-    {
       "title": "2026 MBC배 전국수영대회(수구)",
       "place": "김천실내수영장",
       "startDate": "20261210",
@@ -773,7 +773,7 @@
       "area": ""
     },
     {
-      "title": "2026 MBC배 전국수영대회(아티스틱스위밍)",
+      "title": "2026 MBC배 전국수영대회(다이빙)",
       "place": "김천실내수영장",
       "startDate": "20261210",
       "endDate": "20261214",
@@ -784,6 +784,16 @@
     },
     {
       "title": "2026 MBC배 전국수영대회(경영)",
+      "place": "김천실내수영장",
+      "startDate": "20261210",
+      "endDate": "20261214",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2026 MBC배 전국수영대회(아티스틱스위밍)",
       "place": "김천실내수영장",
       "startDate": "20261210",
       "endDate": "20261214",
@@ -843,7 +853,7 @@
       "area": ""
     },
     {
-      "title": "제80회 전국남녀종합탁구선수권대회 본선",
+      "title": "제80회 전국남녀종합탁구선수권대회",
       "place": "충북, 제천",
       "startDate": "20261223",
       "endDate": "20261229",
@@ -853,7 +863,7 @@
       "area": ""
     },
     {
-      "title": "제80회 전국남녀종합탁구선수권대회",
+      "title": "제80회 전국남녀종합탁구선수권대회 본선",
       "place": "충북, 제천",
       "startDate": "20261223",
       "endDate": "20261229",
@@ -917,6 +927,296 @@
       "place": "일본 도쿄",
       "startDate": "20270116",
       "endDate": "20270117",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "The 81th Korea National Championship NC-FIS Alpine Race(W)",
+      "place": "Yongpyong Resort",
+      "startDate": "20270120",
+      "endDate": "20270122",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "The 81th Korea National Championship NC-FIS Alpine Race(M)",
+      "place": "Yongpyong Resort",
+      "startDate": "20270120",
+      "endDate": "20270122",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "KOOKMIN University | YONGPYONG FEC Alpine Race(M)",
+      "place": "Yongpyong Resort",
+      "startDate": "20270125",
+      "endDate": "20270126",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "KOOKMIN University | YONGPYONG FEC Alpine Race(W)",
+      "place": "Yongpyong Resort",
+      "startDate": "20270125",
+      "endDate": "20270126",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "BSC | ALPENSIA FEC Alpine Race_1 (W)",
+      "place": "Alpensia Resort",
+      "startDate": "20270128",
+      "endDate": "20270129",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "BSC | ALPENSIA FEC Alpine Race_1 (M)",
+      "place": "Alpensia Resort",
+      "startDate": "20270128",
+      "endDate": "20270129",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2027 대광로제비앙 | 남해오네뜨배 전국스키대회",
+      "place": "알펜시아리조트",
+      "startDate": "20270108",
+      "endDate": "20270109",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "제3회 서원대 총장배 전국 초·중학생 스키 선수권대회",
+      "place": "알펜시아리조트",
+      "startDate": "20270115",
+      "endDate": "20270116",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "제81회 전국스키선수권대회",
+      "place": "모나 용평 레인보우1",
+      "startDate": "20270120",
+      "endDate": "20270122",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "BSC | YONGPYONG FEC Alpine Race (W)",
+      "place": "Yongpyong Resort",
+      "startDate": "20270201",
+      "endDate": "20270202",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "BSC | YONGPYONG FEC Alpine Race (M)",
+      "place": "Yongpyong Resort",
+      "startDate": "20270201",
+      "endDate": "20270202",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "BSC | ALPENSIA FEC Alpine Race_2 (M)",
+      "place": "Alpensia Resort",
+      "startDate": "20270203",
+      "endDate": "20270204",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "BSC | ALPENSIA FEC Alpine Race_2 (W)",
+      "place": "Alpensia Resort",
+      "startDate": "20270203",
+      "endDate": "20270204",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "The 57th KSA President Cup FIS Alpine Race(M)",
+      "place": "O2 Resort",
+      "startDate": "20270223",
+      "endDate": "20270226",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "The 57th KSA President Cup FIS Alpine Race(W)",
+      "place": "O2 Resort",
+      "startDate": "20270223",
+      "endDate": "20270226",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2027 JISAN Resort FIS Alpine Race(M)",
+      "place": "Jisan Forest Resort",
+      "startDate": "20270228",
+      "endDate": "20270301",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2027 JISAN Resort FIS Alpine Race(W)",
+      "place": "Jisan Forest Resort",
+      "startDate": "20270228",
+      "endDate": "20270301",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "제54회 평창군수배 전국학생스키대회",
+      "place": "알펜시아 리조트",
+      "startDate": "20270210",
+      "endDate": "20270211",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2027 경희대 총장배 전국 초·중학생 스키 선수권대회",
+      "place": "하이원 리조트",
+      "startDate": "20270213",
+      "endDate": "20270214",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "제57회 대한스키스노보드협회장배 전국스키대회",
+      "place": "O2리조트",
+      "startDate": "20270223",
+      "endDate": "20270226",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "제57회 대한스키스노보드협회장배 전국스키대회 (12세이하)",
+      "place": "O2 리조트",
+      "startDate": "20270223",
+      "endDate": "20270226",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "The 79th Classification National Championship FIS Alpine Race(W)",
+      "place": "O2 Resort",
+      "startDate": "20270303",
+      "endDate": "20270305",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "The 79th Classification National Championship FIS Alpine Race(M)",
+      "place": "O2 Resort",
+      "startDate": "20270303",
+      "endDate": "20270305",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2027 Pyeongchang Cup FIS Alpine Race(M)",
+      "place": "Yongpyong Resort",
+      "startDate": "20270309",
+      "endDate": "20270312",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2027 Pyeongchang Cup FIS Alpine Race(W)",
+      "place": "Yongpyong Resort",
+      "startDate": "20270309",
+      "endDate": "20270312",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "강원특별자치도지사배 제79회 전국종별스키선수권대회 (15세이하)",
+      "place": "O2 리조트",
+      "startDate": "20270303",
+      "endDate": "20270305",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "강원특별자치도지사배 제79회 전국종별스키선수권대회",
+      "place": "O2 리조트",
+      "startDate": "20270303",
+      "endDate": "20270305",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "제42회 전국학생종별스키대회",
+      "place": "O2 리조트",
+      "startDate": "20270306",
+      "endDate": "20270307",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "제42회 전국학생종별스키대회 (15세이하)",
+      "place": "O2 리조트",
+      "startDate": "20270306",
+      "endDate": "20270307",
       "realm": "체육",
       "fee": "",
       "seq": "",
