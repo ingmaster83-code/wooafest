@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-08T05:35:27.881728",
+  "updated": "2026-12-09T02:23:35.135061",
   "realm": "오페라",
-  "total": 0,
+  "total": 17,
   "items": [
+    {
+      "seq": "",
+      "title": "전남광주통합특별시립오페라단 2026 송년공연 '월드 클래식 오페라 시리즈Ⅵ'",
+      "place": "국립아시아문화전당 극장2",
+      "startDate": "20261217",
+      "endDate": "20261218",
+      "fee": "",
+      "realm": "오페라",
+      "area": "",
+      "lat": "",
+      "lng": "",
+      "thumbnail": "http://www.culture.go.kr/upload/rdf/26/12/rdf_2026120321201445342.jpg",
+      "phone": "062-613-8247",
+      "url": "https://www.mcst.go.kr/kor/s_culture/culture/cultureView.jsp?pSeq=79362",
+      "content": "자세한 정보는 &lsquo;바로가기&rsquo; 링크를 통해 확인하시기 바랍니다."
+    },
     {
       "seq": "",
       "title": "[평택] 2026 제작공연 시리즈 名作 4. 오페라 1970 정미소 연가",
