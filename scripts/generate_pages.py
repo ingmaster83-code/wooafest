@@ -1007,4 +1007,10 @@ if __name__ == '__main__':
     print("\n📄 sitemap.xml 갱신...")
     generate_sitemap(festival_urls, marathon_urls)
 
+    print("\n📄 월별·시군구·마라톤 일정 페이지 생성...")
+    import sys
+    sys.modules.setdefault("generate_pages", sys.modules[__name__])
+    import add_calendar_pages
+    add_calendar_pages.run()
+
     print("\n✅ 페이지 생성 완료!")
