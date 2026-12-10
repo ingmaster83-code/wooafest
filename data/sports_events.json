@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T02:23:54.905636",
-  "total": 75,
+  "updated": "2026-12-10T06:40:21.613450",
+  "total": 85,
   "items": [
     {
       "title": "[WORLD AQUATICS] 세계수영선수권대회(25M)",
@@ -123,7 +123,7 @@
       "area": ""
     },
     {
-      "title": "생활체육 H4 디비전 리그 4차",
+      "title": "2026 생활체육 H4 디비전 리그 4차",
       "place": "아산",
       "startDate": "20261205",
       "endDate": "20261206",
@@ -213,7 +213,7 @@
       "area": ""
     },
     {
-      "title": "유소년 페스티벌 H4 디비전 리그 5차",
+      "title": "2026 유소년 페스티벌 H4 디비전 리그 5차",
       "place": "아산",
       "startDate": "20261212",
       "endDate": "20261213",
@@ -223,7 +223,7 @@
       "area": ""
     },
     {
-      "title": "생활체육 H4 디비전 리그 5차",
+      "title": "2026 생활체육 H4 디비전 리그 5차",
       "place": "아산",
       "startDate": "20261212",
       "endDate": "20261213",
@@ -433,10 +433,20 @@
       "area": ""
     },
     {
-      "title": "KOOKMIN University | YONGPYONG FEC Alpine Race(W)",
-      "place": "Yongpyong Resort",
-      "startDate": "20270125",
-      "endDate": "20270126",
+      "title": "The 57th Korea Ski&amp;Snowboard Association Presidents Cup(W)",
+      "place": "Alpensia Cross-Country Center",
+      "startDate": "20270123",
+      "endDate": "20270124",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "The 57th Korea Ski&amp;Snowboard Association Presidents Cup (M)",
+      "place": "Alpensia Cross-Country Center",
+      "startDate": "20270123",
+      "endDate": "20270124",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -453,10 +463,10 @@
       "area": ""
     },
     {
-      "title": "BSC | ALPENSIA FEC Alpine Race_1 (W)",
-      "place": "Alpensia Resort",
-      "startDate": "20270128",
-      "endDate": "20270129",
+      "title": "KOOKMIN University | YONGPYONG FEC Alpine Race(W)",
+      "place": "Yongpyong Resort",
+      "startDate": "20270125",
+      "endDate": "20270126",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -467,6 +477,26 @@
       "place": "Alpensia Resort",
       "startDate": "20270128",
       "endDate": "20270129",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "BSC | ALPENSIA FEC Alpine Race_1 (W)",
+      "place": "Alpensia Resort",
+      "startDate": "20270128",
+      "endDate": "20270129",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "제42회 전국학생종별스키대회(크로스컨트리)",
+      "place": "알펜시아 크로스컨트리경기장",
+      "startDate": "20270104",
+      "endDate": "20270106",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -533,6 +563,16 @@
       "area": ""
     },
     {
+      "title": "제57회 대한스키스노보드협회장배 전국스키대회(크로스컨트리)",
+      "place": "알펜시아 크로스컨트리 경기장",
+      "startDate": "20270123",
+      "endDate": "20270126",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
       "title": "제41회 회장컵 전국바이애슬론대회",
       "place": "평창 알펜시아 바이애슬론센터",
       "startDate": "20270127",
@@ -563,6 +603,26 @@
       "area": ""
     },
     {
+      "title": "The 81h Korea National Championships (M)",
+      "place": "Alpensia Cross-Country Center",
+      "startDate": "20270201",
+      "endDate": "20270203",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "The 81h Korea National Championships (W)",
+      "place": "Alpensia Cross-Country Center",
+      "startDate": "20270201",
+      "endDate": "20270203",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
       "title": "BSC | ALPENSIA FEC Alpine Race_2 (M)",
       "place": "Alpensia Resort",
       "startDate": "20270203",
@@ -583,6 +643,16 @@
       "area": ""
     },
     {
+      "title": "The 57th KSA President Cup FIS Alpine Race(W)",
+      "place": "O2 Resort",
+      "startDate": "20270223",
+      "endDate": "20270226",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
       "title": "The 57th KSA President Cup FIS Alpine Race(M)",
       "place": "O2 Resort",
       "startDate": "20270223",
@@ -593,10 +663,10 @@
       "area": ""
     },
     {
-      "title": "The 57th KSA President Cup FIS Alpine Race(W)",
-      "place": "O2 Resort",
-      "startDate": "20270223",
-      "endDate": "20270226",
+      "title": "2027 JISAN Resort FIS Alpine Race(W)",
+      "place": "Jisan Forest Resort",
+      "startDate": "20270228",
+      "endDate": "20270301",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -613,10 +683,10 @@
       "area": ""
     },
     {
-      "title": "2027 JISAN Resort FIS Alpine Race(W)",
-      "place": "Jisan Forest Resort",
-      "startDate": "20270228",
-      "endDate": "20270301",
+      "title": "제81회 전국스키선수권대회(크로스컨트리)",
+      "place": "알펜시아 크로스컨트리 경기장",
+      "startDate": "20270201",
+      "endDate": "20270202",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -673,10 +743,20 @@
       "area": ""
     },
     {
-      "title": "The 79th Classification National Championship FIS Alpine Race(W)",
-      "place": "O2 Resort",
-      "startDate": "20270303",
-      "endDate": "20270305",
+      "title": "The 79th Classification National Championships (M)",
+      "place": "Alpensia Cross-Country Center",
+      "startDate": "20270301",
+      "endDate": "20270302",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "The 79th Classification National Championships (W)",
+      "place": "Alpensia Cross-Country Center",
+      "startDate": "20270301",
+      "endDate": "20270302",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -693,10 +773,10 @@
       "area": ""
     },
     {
-      "title": "2027 Pyeongchang Cup FIS Alpine Race(M)",
-      "place": "Yongpyong Resort",
-      "startDate": "20270309",
-      "endDate": "20270312",
+      "title": "The 79th Classification National Championship FIS Alpine Race(W)",
+      "place": "O2 Resort",
+      "startDate": "20270303",
+      "endDate": "20270305",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -707,6 +787,26 @@
       "place": "Yongpyong Resort",
       "startDate": "20270309",
       "endDate": "20270312",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2027 Pyeongchang Cup FIS Alpine Race(M)",
+      "place": "Yongpyong Resort",
+      "startDate": "20270309",
+      "endDate": "20270312",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "제79회 전국종별스키선수권대회(크로스컨트리)",
+      "place": "알펜시아 크로스컨트리 경기장",
+      "startDate": "20270301",
+      "endDate": "20270304",
       "realm": "체육",
       "fee": "",
       "seq": "",
