@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:59:58.200010",
+  "updated": "2026-12-15T13:15:25.757717",
   "total": 85,
   "items": [
     {
@@ -7,6 +7,16 @@
       "place": "중국 베이징",
       "startDate": "20261201",
       "endDate": "20261206",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2026 BWF 배드민턴월드투어파이널",
+      "place": "항저우",
+      "startDate": "20261209",
+      "endDate": "20261213",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -23,37 +33,7 @@
       "area": ""
     },
     {
-      "title": "2026 Cross-Country FIS Continental Cup (W)",
-      "place": "Alpensia Cross-Country Center",
-      "startDate": "20261216",
-      "endDate": "20261217",
-      "realm": "체육",
-      "fee": "",
-      "seq": "",
-      "area": ""
-    },
-    {
-      "title": "2026 Cross-Country FIS Continental Cup (M)",
-      "place": "Alpensia Cross-Country Center",
-      "startDate": "20261216",
-      "endDate": "20261217",
-      "realm": "체육",
-      "fee": "",
-      "seq": "",
-      "area": ""
-    },
-    {
       "title": "26/27 FIS FEC WINTER700 (W)",
-      "place": "Alpensia Cross-Country Center",
-      "startDate": "20261219",
-      "endDate": "20261220",
-      "realm": "체육",
-      "fee": "",
-      "seq": "",
-      "area": ""
-    },
-    {
-      "title": "26/27 FIS FEC WINTER700 (M)",
       "place": "Alpensia Cross-Country Center",
       "startDate": "20261219",
       "endDate": "20261220",
@@ -143,16 +123,6 @@
       "area": ""
     },
     {
-      "title": "2026 부산브릿지마라톤대회",
-      "place": "부산",
-      "startDate": "20261206",
-      "endDate": "20261206",
-      "realm": "체육",
-      "fee": "",
-      "seq": "",
-      "area": ""
-    },
-    {
       "title": "2026 부산브릿지하프마라톤대회",
       "place": "부산",
       "startDate": "20261206",
@@ -165,6 +135,16 @@
     {
       "title": "제15회 대한체육회장배 전국생활체육 핀수영대회",
       "place": "안산 대부동복지체육센터 실내수영장",
+      "startDate": "20261206",
+      "endDate": "20261206",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2026 부산브릿지마라톤대회",
+      "place": "부산",
       "startDate": "20261206",
       "endDate": "20261206",
       "realm": "체육",
@@ -213,7 +193,7 @@
       "area": ""
     },
     {
-      "title": "2026 유소년 페스티벌 H4 디비전 리그 5차",
+      "title": "2026 생활체육 H4 디비전 리그 5차",
       "place": "아산",
       "startDate": "20261212",
       "endDate": "20261213",
@@ -223,7 +203,7 @@
       "area": ""
     },
     {
-      "title": "2026 생활체육 H4 디비전 리그 5차",
+      "title": "2026 유소년 페스티벌 H4 디비전 리그 5차",
       "place": "아산",
       "startDate": "20261212",
       "endDate": "20261213",
@@ -333,6 +313,16 @@
       "area": ""
     },
     {
+      "title": "2027 제1회 노기아시아주짓수선수권 파견선발 내부평가전",
+      "place": "충남 선문대학교",
+      "startDate": "20261227",
+      "endDate": "20261227",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
       "title": "제17회 종별선수권대회",
       "place": "평창 알펜시아 바이애슬론센터",
       "startDate": "20261227",
@@ -343,7 +333,7 @@
       "area": ""
     },
     {
-      "title": "삼성생명배 제43회 전국 초등학교 우수선수 초청 왕중왕전 탁구대회 본선",
+      "title": "삼성생명배 제43회 전국 초등학교 우수선수 초청 왕중왕전 탁구대회 예선",
       "place": "삼성트레이닝 센터 탁구장",
       "startDate": "20261229",
       "endDate": "20261230",
@@ -353,7 +343,7 @@
       "area": ""
     },
     {
-      "title": "삼성생명배 제43회 전국 초등학교 우수선수 초청 왕중왕전 탁구대회 예선",
+      "title": "삼성생명배 제43회 전국 초등학교 우수선수 초청 왕중왕전 탁구대회 본선",
       "place": "삼성트레이닝 센터 탁구장",
       "startDate": "20261229",
       "endDate": "20261230",
@@ -377,6 +367,26 @@
       "place": "홍콩",
       "startDate": "20261208",
       "endDate": "20261209",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2027 FIS FEC WINTER700 (W)",
+      "place": "Alpensia Cross-Country Center",
+      "startDate": "20270103",
+      "endDate": "20270104",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2027 FIS FEC WINTER700 (M)",
+      "place": "Alpensia Cross-Country Center",
+      "startDate": "20270103",
+      "endDate": "20270104",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -453,7 +463,7 @@
       "area": ""
     },
     {
-      "title": "KOOKMIN University | YONGPYONG FEC Alpine Race(M)",
+      "title": "KOOKMIN University | YONGPYONG FEC Alpine Race(W)",
       "place": "Yongpyong Resort",
       "startDate": "20270125",
       "endDate": "20270126",
@@ -463,7 +473,7 @@
       "area": ""
     },
     {
-      "title": "KOOKMIN University | YONGPYONG FEC Alpine Race(W)",
+      "title": "KOOKMIN University | YONGPYONG FEC Alpine Race(M)",
       "place": "Yongpyong Resort",
       "startDate": "20270125",
       "endDate": "20270126",
@@ -703,16 +713,6 @@
       "area": ""
     },
     {
-      "title": "2027 경희대 총장배 전국 초·중학생 스키 선수권대회",
-      "place": "하이원 리조트",
-      "startDate": "20270213",
-      "endDate": "20270214",
-      "realm": "체육",
-      "fee": "",
-      "seq": "",
-      "area": ""
-    },
-    {
       "title": "제108회 전국동계체육대회",
       "place": "강원",
       "startDate": "20270217",
@@ -723,8 +723,8 @@
       "area": ""
     },
     {
-      "title": "제57회 대한스키스노보드협회장배 전국스키대회",
-      "place": "O2리조트",
+      "title": "제57회 대한스키스노보드협회장배 전국스키대회 (12세이하)",
+      "place": "O2 리조트",
       "startDate": "20270223",
       "endDate": "20270226",
       "realm": "체육",
@@ -733,8 +733,8 @@
       "area": ""
     },
     {
-      "title": "제57회 대한스키스노보드협회장배 전국스키대회 (12세이하)",
-      "place": "O2 리조트",
+      "title": "제57회 대한스키스노보드협회장배 전국스키대회",
+      "place": "O2리조트",
       "startDate": "20270223",
       "endDate": "20270226",
       "realm": "체육",
