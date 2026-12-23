@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T21:52:39.362201",
-  "total": 90,
+  "updated": "2026-12-23T21:53:34.554619",
+  "total": 93,
   "items": [
     {
       "title": "[WORLD AQUATICS] 세계수영선수권대회(25M)",
@@ -363,7 +363,7 @@
       "area": ""
     },
     {
-      "title": "2027 FIS FEC WINTER700 (W)",
+      "title": "2027 FIS FEC WINTER700 (M)",
       "place": "Alpensia Cross-Country Center",
       "startDate": "20270103",
       "endDate": "20270104",
@@ -373,7 +373,7 @@
       "area": ""
     },
     {
-      "title": "2027 FIS FEC WINTER700 (M)",
+      "title": "2027 FIS FEC WINTER700 (W)",
       "place": "Alpensia Cross-Country Center",
       "startDate": "20270103",
       "endDate": "20270104",
@@ -403,7 +403,7 @@
       "area": ""
     },
     {
-      "title": "The 81th Korea National Championship NC-FIS Alpine Race(M)",
+      "title": "The 81th Korea National Championship NC-FIS Alpine Race(W)",
       "place": "Yongpyong Resort",
       "startDate": "20270120",
       "endDate": "20270122",
@@ -413,7 +413,7 @@
       "area": ""
     },
     {
-      "title": "The 81th Korea National Championship NC-FIS Alpine Race(W)",
+      "title": "The 81th Korea National Championship NC-FIS Alpine Race(M)",
       "place": "Yongpyong Resort",
       "startDate": "20270120",
       "endDate": "20270122",
@@ -503,7 +503,7 @@
       "area": ""
     },
     {
-      "title": "제17회 한국학생연맹회장컵 전국바이애슬론대회",
+      "title": "제3회 HAPPY700 평창군 전국바이애슬론대회",
       "place": "평창 알펜시아 바이애슬론센터",
       "startDate": "20270104",
       "endDate": "20270107",
@@ -513,7 +513,7 @@
       "area": ""
     },
     {
-      "title": "제3회 HAPPY700 평창군 전국바이애슬론대회",
+      "title": "제17회 한국학생연맹회장컵 전국바이애슬론대회",
       "place": "평창 알펜시아 바이애슬론센터",
       "startDate": "20270104",
       "endDate": "20270107",
@@ -593,10 +593,30 @@
       "area": ""
     },
     {
+      "title": "제79회 전국종별스키선수권대회(프리스타일)",
+      "place": "용평, 휘닉스 웰리힐리",
+      "startDate": "20270121",
+      "endDate": "20270202",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
       "title": "제57회 대한스키스노보드협회장배 전국스키대회(크로스컨트리)",
       "place": "알펜시아 크로스컨트리 경기장",
       "startDate": "20270123",
       "endDate": "20270126",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "제57회 대한스키스노보드협회장배 전국스키대회(프리스타일)",
+      "place": "휘닉스, 웰리힐리",
+      "startDate": "20270125",
+      "endDate": "20270219",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -737,6 +757,16 @@
       "place": "알펜시아 크로스컨트리 경기장",
       "startDate": "20270201",
       "endDate": "20270202",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "제81회 전국스키선수권대회(프리스타일)",
+      "place": "휘닉스, 웰리힐리",
+      "startDate": "20270201",
+      "endDate": "20270226",
       "realm": "체육",
       "fee": "",
       "seq": "",
