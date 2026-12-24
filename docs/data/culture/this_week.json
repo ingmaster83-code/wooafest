@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-23T21:53:34.562613",
+  "updated": "2026-12-24T21:54:33.233568",
   "period": "2026-12-21~2026-12-27",
-  "total": 58,
+  "total": 61,
   "items": [
+    {
+      "seq": "",
+      "title": "2026 김포아트홀 크리스마스 특별기획공연: 발레 호두까기 인형",
+      "place": "김포아트홀",
+      "startDate": "20261224",
+      "endDate": "20261225",
+      "fee": "",
+      "realm": "무용",
+      "area": "",
+      "lat": "",
+      "lng": "",
+      "thumbnail": "http://www.culture.go.kr/upload/rdf/26/11/rdf_2026112521172877724.gif",
+      "phone": "031-999-3968",
+      "url": "https://www.mcst.go.kr/kor/s_culture/culture/cultureView.jsp?pSeq=80218",
+      "content": "자세한 정보는 &lsquo;바로가기&rsquo; 링크를 통해 확인하시기 바랍니다."
+    },
+    {
+      "seq": "",
+      "title": "[서울 종로] 2026 유니버설발레단 〈호두까기인형〉",
+      "place": "세종문화회관 세종대극장",
+      "startDate": "20261217",
+      "endDate": "20261230",
+      "fee": "",
+      "realm": "무용",
+      "area": "",
+      "lat": "",
+      "lng": "",
+      "thumbnail": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/a98ae9a171be4f12a9bf82834b3359af.png",
+      "phone": "유니버설발레단 02-6949-1777",
+      "url": "https://www.mcst.go.kr/kor/s_culture/culture/cultureView.jsp?pSeq=79873",
+      "content": "자세한 정보는 &lsquo;바로가기&rsquo; 링크를 통해 확인하시기 바랍니다."
+    },
     {
       "seq": "",
       "title": "[도고아트홀] 2026년 12월 기획 공연 안내",
@@ -66,6 +98,22 @@
       "phone": "02-2280-4114",
       "url": "https://www.mcst.go.kr/kor/s_culture/culture/cultureView.jsp?pSeq=76565",
       "content": "국가무형문화재 '적벽가' 예능보유자 윤진철 명창의 깊은 소리와 진솔한 삶의 이야기를 가까이에서 만나는 시간."
+    },
+    {
+      "seq": "",
+      "title": "2026 김포아트홀 크리스마스 특별기획공연: 발레 호두까기 인형",
+      "place": "김포아트홀",
+      "startDate": "20261224",
+      "endDate": "20261225",
+      "fee": "",
+      "realm": "무용",
+      "area": "",
+      "lat": "",
+      "lng": "",
+      "thumbnail": "http://www.culture.go.kr/upload/rdf/26/11/rdf_2026112521172877724.gif",
+      "phone": "031-999-3968",
+      "url": "https://www.mcst.go.kr/kor/s_culture/culture/cultureView.jsp?pSeq=80218",
+      "content": "자세한 정보는 &lsquo;바로가기&rsquo; 링크를 통해 확인하시기 바랍니다."
     },
     {
       "seq": "",

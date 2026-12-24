@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:53:34.554619",
+  "updated": "2026-12-24T21:54:33.226069",
   "total": 93,
   "items": [
     {
@@ -433,16 +433,6 @@
       "area": ""
     },
     {
-      "title": "The 57th Korea Ski&amp;Snowboard Association Presidents Cup(W)",
-      "place": "Alpensia Cross-Country Center",
-      "startDate": "20270123",
-      "endDate": "20270124",
-      "realm": "체육",
-      "fee": "",
-      "seq": "",
-      "area": ""
-    },
-    {
       "title": "The 57th Korea Ski&amp;Snowboard Association Presidents Cup (M)",
       "place": "Alpensia Cross-Country Center",
       "startDate": "20270123",
@@ -453,10 +443,10 @@
       "area": ""
     },
     {
-      "title": "KOOKMIN University | YONGPYONG FEC Alpine Race(W)",
-      "place": "Yongpyong Resort",
-      "startDate": "20270125",
-      "endDate": "20270126",
+      "title": "The 57th Korea Ski&amp;Snowboard Association Presidents Cup(W)",
+      "place": "Alpensia Cross-Country Center",
+      "startDate": "20270123",
+      "endDate": "20270124",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -473,7 +463,37 @@
       "area": ""
     },
     {
-      "title": "BSC | ALPENSIA FEC Alpine Race_1 (M)",
+      "title": "KOOKMIN University | YONGPYONG FEC Alpine Race(W)",
+      "place": "Yongpyong Resort",
+      "startDate": "20270125",
+      "endDate": "20270126",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "제57회 대한스키스노보드협회장배 전국스키대회(스노보드)",
+      "place": "휘닉스, 웰리힐리",
+      "startDate": "20270125",
+      "endDate": "20270223",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "제81회 전국스키선수권대회(스노보드)",
+      "place": "휘닉스, 웰리힐리, 하이원",
+      "startDate": "20270125",
+      "endDate": "20270304",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "BSC | ALPENSIA FEC Alpine Race_1 (W)",
       "place": "Alpensia Resort",
       "startDate": "20270128",
       "endDate": "20270129",
@@ -483,7 +503,7 @@
       "area": ""
     },
     {
-      "title": "BSC | ALPENSIA FEC Alpine Race_1 (W)",
+      "title": "BSC | ALPENSIA FEC Alpine Race_1 (M)",
       "place": "Alpensia Resort",
       "startDate": "20270128",
       "endDate": "20270129",
@@ -503,7 +523,7 @@
       "area": ""
     },
     {
-      "title": "제3회 HAPPY700 평창군 전국바이애슬론대회",
+      "title": "제17회 한국학생연맹회장컵 전국바이애슬론대회",
       "place": "평창 알펜시아 바이애슬론센터",
       "startDate": "20270104",
       "endDate": "20270107",
@@ -513,7 +533,7 @@
       "area": ""
     },
     {
-      "title": "제17회 한국학생연맹회장컵 전국바이애슬론대회",
+      "title": "제3회 HAPPY700 평창군 전국바이애슬론대회",
       "place": "평창 알펜시아 바이애슬론센터",
       "startDate": "20270104",
       "endDate": "20270107",
@@ -617,26 +637,6 @@
       "place": "휘닉스, 웰리힐리",
       "startDate": "20270125",
       "endDate": "20270219",
-      "realm": "체육",
-      "fee": "",
-      "seq": "",
-      "area": ""
-    },
-    {
-      "title": "제57회 대한스키스노보드협회장배 전국스키대회",
-      "place": "휘닉스, 웰리힐리",
-      "startDate": "20270125",
-      "endDate": "20270223",
-      "realm": "체육",
-      "fee": "",
-      "seq": "",
-      "area": ""
-    },
-    {
-      "title": "제81회 전국스키선수권대회",
-      "place": "휘닉스, 웰리힐리, 하이원",
-      "startDate": "20270125",
-      "endDate": "20270304",
       "realm": "체육",
       "fee": "",
       "seq": "",
