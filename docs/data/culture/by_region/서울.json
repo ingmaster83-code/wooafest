@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T21:19:00.517043",
+  "updated": "2026-12-29T00:52:40.469423",
   "region": "서울",
-  "total": 0,
+  "total": 10,
   "items": [
     {
       "seq": "393376",
@@ -113,13 +113,13 @@
       "title": "늘근도둑이야기",
       "place": "아트포레스트 1관",
       "startDate": "20220305",
-      "endDate": "20261231",
+      "endDate": "20271231",
       "fee": "",
       "realm": "연극",
       "area": "",
       "lat": "",
       "lng": "",
-      "thumbnail": "http://www.culture.go.kr/upload/rdf/25/09/show_2025092617561683206.jpg",
+      "thumbnail": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202612/4b9b54d3281a4b82beb961b5f26dc5d6.jpg",
       "phone": "",
       "url": ""
     },
