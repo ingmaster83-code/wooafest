@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T22:40:12.069224",
-  "total": 96,
+  "updated": "2026-12-30T22:43:18.708991",
+  "total": 113,
   "items": [
     {
       "title": "[WORLD AQUATICS] 세계수영선수권대회(25M)",
@@ -103,7 +103,7 @@
       "area": ""
     },
     {
-      "title": "2026 유소년 페스티벌 H4 디비전 리그 4차",
+      "title": "2026 생활체육 H4 디비전 리그 4차",
       "place": "아산",
       "startDate": "20261205",
       "endDate": "20261206",
@@ -113,7 +113,7 @@
       "area": ""
     },
     {
-      "title": "2026 생활체육 H4 디비전 리그 4차",
+      "title": "2026 유소년 페스티벌 H4 디비전 리그 4차",
       "place": "아산",
       "startDate": "20261205",
       "endDate": "20261206",
@@ -133,16 +133,6 @@
       "area": ""
     },
     {
-      "title": "2026 부산브릿지마라톤대회",
-      "place": "부산",
-      "startDate": "20261206",
-      "endDate": "20261206",
-      "realm": "체육",
-      "fee": "",
-      "seq": "",
-      "area": ""
-    },
-    {
       "title": "제15회 대한체육회장배 전국생활체육 핀수영대회",
       "place": "안산 대부동복지체육센터 실내수영장",
       "startDate": "20261206",
@@ -153,7 +143,17 @@
       "area": ""
     },
     {
-      "title": "2026 MBC배 전국수영대회(다이빙)",
+      "title": "2026 부산브릿지마라톤대회",
+      "place": "부산",
+      "startDate": "20261206",
+      "endDate": "20261206",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2026 MBC배 전국수영대회(아티스틱스위밍)",
       "place": "김천실내수영장",
       "startDate": "20261210",
       "endDate": "20261214",
@@ -173,7 +173,7 @@
       "area": ""
     },
     {
-      "title": "2026 MBC배 전국수영대회(아티스틱스위밍)",
+      "title": "2026 MBC배 전국수영대회(다이빙)",
       "place": "김천실내수영장",
       "startDate": "20261210",
       "endDate": "20261214",
@@ -193,7 +193,7 @@
       "area": ""
     },
     {
-      "title": "2026 유소년 페스티벌 H4 디비전 리그 5차",
+      "title": "2026 생활체육 H4 디비전 리그 5차",
       "place": "아산",
       "startDate": "20261212",
       "endDate": "20261213",
@@ -203,7 +203,7 @@
       "area": ""
     },
     {
-      "title": "2026 생활체육 H4 디비전 리그 5차",
+      "title": "2026 유소년 페스티벌 H4 디비전 리그 5차",
       "place": "아산",
       "startDate": "20261212",
       "endDate": "20261213",
@@ -303,7 +303,7 @@
       "area": ""
     },
     {
-      "title": "제80회 전국남녀종합탁구선수권대회 본선",
+      "title": "제80회 전국남녀종합탁구선수권대회",
       "place": "충북, 제천",
       "startDate": "20261223",
       "endDate": "20261229",
@@ -313,7 +313,7 @@
       "area": ""
     },
     {
-      "title": "제80회 전국남녀종합탁구선수권대회",
+      "title": "제80회 전국남녀종합탁구선수권대회 본선",
       "place": "충북, 제천",
       "startDate": "20261223",
       "endDate": "20261229",
@@ -683,6 +683,16 @@
       "area": ""
     },
     {
+      "title": "[OCA] 제47차 OCA총회",
+      "place": "카타르 도하",
+      "startDate": "20270127",
+      "endDate": "20270127",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
       "title": "BSC | YONGPYONG FEC Alpine Race (W)",
       "place": "Yongpyong Resort",
       "startDate": "20270201",
@@ -723,6 +733,16 @@
       "area": ""
     },
     {
+      "title": "[FIS] 알파인스키세계선수권대회",
+      "place": "스위스 크랑몬타나",
+      "startDate": "20270201",
+      "endDate": "20270214",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
       "title": "BSC | ALPENSIA FEC Alpine Race_2 (W)",
       "place": "Alpensia Resort",
       "startDate": "20270203",
@@ -743,10 +763,40 @@
       "area": ""
     },
     {
+      "title": "[FIL] 제54회 루지세계선수권대회",
+      "place": "오스트리아 인스브루크-티롤",
+      "startDate": "20270203",
+      "endDate": "20270208",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
       "title": "2027 정선군 아리아리 스노보드 대회(국내/AC)",
       "place": "하이원리조트",
       "startDate": "20270204",
       "endDate": "20270205",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "[IBU] 바이애슬론세계선수권대회",
+      "place": "에스토니아 오테파",
+      "startDate": "20270210",
+      "endDate": "20270221",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "The 57th KSA President Cup FIS Alpine Race(W)",
+      "place": "O2 Resort",
+      "startDate": "20270223",
+      "endDate": "20270226",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -763,10 +813,20 @@
       "area": ""
     },
     {
-      "title": "The 57th KSA President Cup FIS Alpine Race(W)",
-      "place": "O2 Resort",
-      "startDate": "20270223",
-      "endDate": "20270226",
+      "title": "[FIS] 크로스컨트리세계선수권대회",
+      "place": "스웨덴 팔룬",
+      "startDate": "20270224",
+      "endDate": "20270308",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "[ISU] 스피드스케이팅 세계선수권대회",
+      "place": "중국 베이징",
+      "startDate": "20270225",
+      "endDate": "20270228",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -833,16 +893,6 @@
       "area": ""
     },
     {
-      "title": "제57회 대한스키스노보드협회장배 전국스키대회 (12세이하)",
-      "place": "O2 리조트",
-      "startDate": "20270223",
-      "endDate": "20270226",
-      "realm": "체육",
-      "fee": "",
-      "seq": "",
-      "area": ""
-    },
-    {
       "title": "제57회 대한스키스노보드협회장배 전국스키대회",
       "place": "O2리조트",
       "startDate": "20270223",
@@ -853,10 +903,10 @@
       "area": ""
     },
     {
-      "title": "The 79th Classification National Championships (W)",
-      "place": "Alpensia Cross-Country Center",
-      "startDate": "20270301",
-      "endDate": "20270302",
+      "title": "제57회 대한스키스노보드협회장배 전국스키대회 (12세이하)",
+      "place": "O2 리조트",
+      "startDate": "20270223",
+      "endDate": "20270226",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -873,10 +923,10 @@
       "area": ""
     },
     {
-      "title": "The 79th Classification National Championship FIS Alpine Race(M)",
-      "place": "O2 Resort",
-      "startDate": "20270303",
-      "endDate": "20270305",
+      "title": "The 79th Classification National Championships (W)",
+      "place": "Alpensia Cross-Country Center",
+      "startDate": "20270301",
+      "endDate": "20270302",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -893,10 +943,20 @@
       "area": ""
     },
     {
-      "title": "2027 Pyeongchang Cup FIS Alpine Race(M)",
-      "place": "Yongpyong Resort",
-      "startDate": "20270309",
-      "endDate": "20270312",
+      "title": "The 79th Classification National Championship FIS Alpine Race(M)",
+      "place": "O2 Resort",
+      "startDate": "20270303",
+      "endDate": "20270305",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "[FIS] 스노보드 세계선수권대회",
+      "place": "오스트리아 몬타폰",
+      "startDate": "20270306",
+      "endDate": "20270321",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -907,6 +967,36 @@
       "place": "Yongpyong Resort",
       "startDate": "20270309",
       "endDate": "20270312",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2027 Pyeongchang Cup FIS Alpine Race(M)",
+      "place": "Yongpyong Resort",
+      "startDate": "20270309",
+      "endDate": "20270312",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "[ISU] 쇼트트랙 세계선수권대회",
+      "place": "대한민국 서울",
+      "startDate": "20270312",
+      "endDate": "20270314",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "[OCA] 제6회 리아드 아시아실내무도경기대회",
+      "place": "사우디아라비아 리아드",
+      "startDate": "20270328",
+      "endDate": "20270408",
       "realm": "체육",
       "fee": "",
       "seq": "",
@@ -957,6 +1047,86 @@
       "place": "O2 리조트",
       "startDate": "20270306",
       "endDate": "20270307",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "[IOC] IOC집행위원회",
+      "place": "스위스 로잔",
+      "startDate": "20270302",
+      "endDate": "20270303",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "[WADA] WADA연례회의",
+      "place": "스위스 로잔",
+      "startDate": "20270317",
+      "endDate": "20270318",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "[WBSC] 소프트볼월드컵",
+      "place": "호주 레드클리프",
+      "startDate": "20270405",
+      "endDate": "20270411",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "[IOC] IOC집행위원회",
+      "place": "도미니카공화국 푼타카나",
+      "startDate": "20270426",
+      "endDate": "20270428",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "[IOC] 제147차 IOC총회",
+      "place": "도미니카공화국 푼타카나",
+      "startDate": "20270429",
+      "endDate": "20270501",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "[IIHF] 남자아이스하키 세계선수권대회",
+      "place": "독일 뒤셀도르프-만하임",
+      "startDate": "20270514",
+      "endDate": "20270530",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "[ITTF] 세계탁구선수권대회",
+      "place": "카자흐스탄 아스타나",
+      "startDate": "20270522",
+      "endDate": "20270530",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "[SportAccord] 스포츠어코드컨벤션",
+      "place": "아제르바이잔 바쿠",
+      "startDate": "20270509",
+      "endDate": "20270513",
       "realm": "체육",
       "fee": "",
       "seq": "",
