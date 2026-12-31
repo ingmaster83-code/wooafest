@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T22:43:18.708991",
-  "total": 113,
+  "updated": "2026-12-31T22:33:46.392092",
+  "total": 115,
   "items": [
     {
       "title": "[WORLD AQUATICS] 세계수영선수권대회(25M)",
@@ -103,7 +103,7 @@
       "area": ""
     },
     {
-      "title": "2026 생활체육 H4 디비전 리그 4차",
+      "title": "2026 유소년 페스티벌 H4 디비전 리그 4차",
       "place": "아산",
       "startDate": "20261205",
       "endDate": "20261206",
@@ -113,7 +113,7 @@
       "area": ""
     },
     {
-      "title": "2026 유소년 페스티벌 H4 디비전 리그 4차",
+      "title": "2026 생활체육 H4 디비전 리그 4차",
       "place": "아산",
       "startDate": "20261205",
       "endDate": "20261206",
@@ -153,7 +153,17 @@
       "area": ""
     },
     {
-      "title": "2026 MBC배 전국수영대회(아티스틱스위밍)",
+      "title": "2027 제23회 아시아 주니어 스쿼시 선수권대회(단체전) 파견 선발전",
+      "place": "천안스쿼시클럽",
+      "startDate": "20261210",
+      "endDate": "20261212",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
+      "title": "2026 MBC배 전국수영대회(다이빙)",
       "place": "김천실내수영장",
       "startDate": "20261210",
       "endDate": "20261214",
@@ -173,7 +183,7 @@
       "area": ""
     },
     {
-      "title": "2026 MBC배 전국수영대회(다이빙)",
+      "title": "2026 MBC배 전국수영대회(아티스틱스위밍)",
       "place": "김천실내수영장",
       "startDate": "20261210",
       "endDate": "20261214",
@@ -283,7 +293,7 @@
       "area": ""
     },
     {
-      "title": "제53회 전국남녀 스프린트 스피드스케이팅 선수권대회",
+      "title": "제81회 전국남녀 종합 스피드스케이팅 선수권대회",
       "place": "태릉국제스케이트장",
       "startDate": "20261223",
       "endDate": "20261224",
@@ -293,7 +303,7 @@
       "area": ""
     },
     {
-      "title": "제81회 전국남녀 종합 스피드스케이팅 선수권대회",
+      "title": "제53회 전국남녀 스프린트 스피드스케이팅 선수권대회",
       "place": "태릉국제스케이트장",
       "startDate": "20261223",
       "endDate": "20261224",
@@ -443,7 +453,7 @@
       "area": ""
     },
     {
-      "title": "The 57th Korea Ski&amp;Snowboard Association Presidents Cup(W)",
+      "title": "The 57th Korea Ski&amp;Snowboard Association Presidents Cup (M)",
       "place": "Alpensia Cross-Country Center",
       "startDate": "20270123",
       "endDate": "20270124",
@@ -453,7 +463,7 @@
       "area": ""
     },
     {
-      "title": "The 57th Korea Ski&amp;Snowboard Association Presidents Cup (M)",
+      "title": "The 57th Korea Ski&amp;Snowboard Association Presidents Cup(W)",
       "place": "Alpensia Cross-Country Center",
       "startDate": "20270123",
       "endDate": "20270124",
@@ -503,7 +513,7 @@
       "area": ""
     },
     {
-      "title": "BSC | ALPENSIA FEC Alpine Race_1 (M)",
+      "title": "BSC | ALPENSIA FEC Alpine Race_1 (W)",
       "place": "Alpensia Resort",
       "startDate": "20270128",
       "endDate": "20270129",
@@ -513,7 +523,7 @@
       "area": ""
     },
     {
-      "title": "BSC | ALPENSIA FEC Alpine Race_1 (W)",
+      "title": "BSC | ALPENSIA FEC Alpine Race_1 (M)",
       "place": "Alpensia Resort",
       "startDate": "20270128",
       "endDate": "20270129",
@@ -613,6 +623,16 @@
       "area": ""
     },
     {
+      "title": "2027 KHA 디비전리그 (동해)",
+      "place": "동해",
+      "startDate": "20270116",
+      "endDate": "20270130",
+      "realm": "체육",
+      "fee": "",
+      "seq": "",
+      "area": ""
+    },
+    {
       "title": "제3회 서원대 총장배 전국 스키 선수권 대회",
       "place": "오투리조트",
       "startDate": "20270117",
@@ -693,7 +713,7 @@
       "area": ""
     },
     {
-      "title": "BSC | YONGPYONG FEC Alpine Race (W)",
+      "title": "BSC | YONGPYONG FEC Alpine Race (M)",
       "place": "Yongpyong Resort",
       "startDate": "20270201",
       "endDate": "20270202",
@@ -703,7 +723,7 @@
       "area": ""
     },
     {
-      "title": "BSC | YONGPYONG FEC Alpine Race (M)",
+      "title": "BSC | YONGPYONG FEC Alpine Race (W)",
       "place": "Yongpyong Resort",
       "startDate": "20270201",
       "endDate": "20270202",
@@ -833,7 +853,7 @@
       "area": ""
     },
     {
-      "title": "2027 JISAN Resort FIS Alpine Race(W)",
+      "title": "2027 JISAN Resort FIS Alpine Race(M)",
       "place": "Jisan Forest Resort",
       "startDate": "20270228",
       "endDate": "20270301",
@@ -843,7 +863,7 @@
       "area": ""
     },
     {
-      "title": "2027 JISAN Resort FIS Alpine Race(M)",
+      "title": "2027 JISAN Resort FIS Alpine Race(W)",
       "place": "Jisan Forest Resort",
       "startDate": "20270228",
       "endDate": "20270301",
