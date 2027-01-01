@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T22:32:46.775937",
+  "updated": "2027-01-01T22:37:29.537071",
   "region": "전북",
-  "total": 0,
+  "total": 10,
   "items": [
     {
       "seq": "393376",
@@ -49,21 +49,6 @@
       "url": ""
     },
     {
-      "seq": "246265",
-      "title": "개방 수장고 개편",
-      "place": "국립현대미술관 청주관",
-      "startDate": "20201203",
-      "endDate": "20261231",
-      "fee": "",
-      "realm": "전시",
-      "area": "",
-      "lat": "",
-      "lng": "",
-      "thumbnail": "http://www.culture.go.kr/upload/rdf/23/05/show_202305231185612403.jpg",
-      "phone": "",
-      "url": ""
-    },
-    {
       "seq": "245862",
       "title": "[온라인 특별전] 막걸리, 거친 일상의 벗",
       "place": "국립민속박물관",
@@ -90,21 +75,6 @@
       "lat": "",
       "lng": "",
       "thumbnail": "http://www.culture.go.kr/upload/rdf/24/12/rdf_2024121221251712836.jpg",
-      "phone": "",
-      "url": ""
-    },
-    {
-      "seq": "396296",
-      "title": "하남역사박물관 이성산성 실감관 &lt;이성산성, 한강을 지배하다&gt;",
-      "place": "하남역사박물관",
-      "startDate": "20210325",
-      "endDate": "20261231",
-      "fee": "",
-      "realm": "전시",
-      "area": "",
-      "lat": "",
-      "lng": "",
-      "thumbnail": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202609/5140e219993140be811b2547d12abb06.jpg",
       "phone": "",
       "url": ""
     },
@@ -150,6 +120,36 @@
       "lat": "",
       "lng": "",
       "thumbnail": "http://www.culture.go.kr/upload/rdf/22/08/show_2022082315161227864.png",
+      "phone": "",
+      "url": ""
+    },
+    {
+      "seq": "249345",
+      "title": "그리스가 로마에게, 로마가 그리스에게",
+      "place": "국립중앙박물관 대강당",
+      "startDate": "20230615",
+      "endDate": "20270530",
+      "fee": "",
+      "realm": "전시",
+      "area": "",
+      "lat": "",
+      "lng": "",
+      "thumbnail": "http://www.culture.go.kr/upload/rdf/23/06/show_2023063016151387255.jpg",
+      "phone": "",
+      "url": ""
+    },
+    {
+      "seq": "255674",
+      "title": "어느 건축가의 흔적",
+      "place": "김중업박물관 어울마당",
+      "startDate": "20230905",
+      "endDate": "20301231",
+      "fee": "",
+      "realm": "전시",
+      "area": "",
+      "lat": "",
+      "lng": "",
+      "thumbnail": "http://www.culture.go.kr/upload/rdf/23/09/show_202309141555732557.jpg",
       "phone": "",
       "url": ""
     }
